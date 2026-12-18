@@ -17,9 +17,10 @@ jobs:
       run: npm ci
     - name: Install Playwright Browsers
       run: npx playwright install --with-deps
-    - uses: azure/login@v3
+    - name: Azure Login 
+      uses: azure/login@v3
       with:
-        creds: ${{ secrets.AZURE_CREDENTIALS }}
+        creds: ${{ secrets.AZURE_CREDTIONALS }}
 
     - name: Run Playwright tests
       run:  npx playwright test --config playwright.service.config.js --workers=4 
