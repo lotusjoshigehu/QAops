@@ -1,0 +1,1 @@
+[{"uid":"c1827a26ad73b0c7","name":"@web first test case","time":{"start":1797070117428,"stop":1797070132154,"duration":14726},"status":"passed","severity":"normal"},{"uid":"d2bc1d205bbba171","name":"@web browser contest playwright test","time":{"start":1797070117407,"stop":1797070125787,"duration":8380},"status":"passed","severity":"normal"}]

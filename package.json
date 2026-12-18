@@ -1,0 +1,16 @@
+{
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "allure-playwright": "^3.16.0"
+  },
+  "dependencies": {
+    "@cucumber/cucumber": "^12.9.0",
+    "playwright": "^1.66.0"
+  },
+  "scripts": {
+    "Regression":"npx cucumber-js --tags \"@Regression\" --format html:cucumber-report.html --retry 1 --exit",
+    "parllel":"npx cucumber-js features/ecommerce.feature --parallel 2",
+    "tags" :"npx cucumber-js --tags \"@Regression\" --exit" 
+  },
+  "type": "commonjs"
+}

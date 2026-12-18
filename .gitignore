@@ -1,0 +1,10 @@
+node_modules/
+test-results/
+playwright-report/
+cucumber-report.html
+screenshot1.png
+.env
+.env.*
+playwright/.auth/
+state.json
+storageState.json
