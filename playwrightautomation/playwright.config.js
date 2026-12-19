@@ -24,7 +24,7 @@ const config=({
   use :
   {
     browserName:'chromium',
-    headless:false,// now the test is on in headmode so no use of writting  npx playwright test --headed
+    headless:true,// now the test is on in headmode so no use of writting  npx playwright test --headed
     actionTimeout:10*1000,// timeout for an particular action
     navigationTimeout:20*1000,
     screenShot :'on',// screenshot of every automation tool
